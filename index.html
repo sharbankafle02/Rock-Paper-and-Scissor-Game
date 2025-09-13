@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper and Scissor Game</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1 class="heading">Rock, Paper and Scissor</h1>
+        <div class="game-container">
+            <div class="button-container">
+                <button id="rock" onclick="playGame('rock')">
+                    <img src="rock-emoji.png">
+                </button>
+                <button id="paper" onclick="playGame('paper')">
+                    <img src="paper-emoji.png">
+                </button>
+                <button id="scissor" onclick="playGame('scissors')">
+                    <img src="scissors-emoji.png">
+                </button>
+            </div>
+            <div class="result-container">
+                <h2 id="result"></h2>
+            </div>
+            <div class="choice-container">
+                <div class="player-choice-container">
+                    <div class="player-name-container">
+                        <p class="player-choice">Player: </p>
+                    </div>
+                    <button id="player">
+                        <img id="player-image">
+                    </button>
+                </div>
+                <div class="computer-choice-container">
+                     <div class="computer-name-container">
+                        <p class="computer-choice">Computer: </p>
+                    </div>
+                    <button id="computer">
+                        <img id="computer-image">
+                    </button>
+                </div>
+            </div>
+            <div class="result-container">
+                <p id="player-result">Player: 0</p>
+                <p id="computer-result">Computer: 0</p>
+                <p id="tie-result">Tie: 0</p>
+            </div>
+            <div class="reset-container">
+                <button id="reset-button">
+                    RESET
+                </button>
+            </div>
+        </div>
+    </div>
+<script src="index.js"></script>
+</body>
+</html>
